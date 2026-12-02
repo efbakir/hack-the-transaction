@@ -17,5 +17,7 @@ Theme: cyber risk, payments and commerce.
 
 ## Setup
 
-1. Copy `.env.example` to `.env` and fill it in
-2. Open Bank Project sandbox: https://apisandbox-portal.openbankproject.com
+1. Sign up for the Open Bank Project sandbox: https://apisandbox-portal.openbankproject.com/register
+2. Log in and register an app to get a consumer key: https://apisandbox-portal.openbankproject.com/consumers/register
+3. Copy `.env.example` to `.env` and fill it in. No commas in the password, OBP login cannot read them
+4. Check your login: `node scripts/check-obp.mjs` (needs Node 20.12 or newer)
